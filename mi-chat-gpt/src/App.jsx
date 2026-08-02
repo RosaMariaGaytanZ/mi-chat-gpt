@@ -22,7 +22,7 @@ function App() {
     <div className="flex flex-col h-screen bg-gray-900 text-gray-100">
       {/* Encabezado */}
       <header className="p-4 border-b border-gray-800 text-center font-bold text-lg">
-        Clon ChatGPT - Parte 2 (Ollama + DeepSeek)
+        Clon ChatGPT - Parte 3 (Ollama + DeepSeek)
       </header>
 
       {/* Componente de Historial de Conversación */}

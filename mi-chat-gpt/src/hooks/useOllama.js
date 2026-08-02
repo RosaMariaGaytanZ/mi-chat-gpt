@@ -20,8 +20,9 @@ export function useOllama() {
         },
         body: JSON.stringify({
           model: 'deepseek-r1:1.5b',
+          system: 'Responde siempre en español. Mantén un tono claro, amable y conciso.',
           prompt: promptText,
-          stream: false, // Se puede cambiar a true en entregas futuras para streaming
+          stream: false, 
         }),
       });
 

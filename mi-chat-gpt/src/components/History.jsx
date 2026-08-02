@@ -1,8 +1,14 @@
+import { useEffect, useRef } from 'react';
 import { useChatContext } from '../context/ChatContext';
 
 export default function History() {
   const { state } = useChatContext();
   const { messages, isLoading, error } = state;
+
+  const messageEndRef = useRef(null);
+  useEffect (() => {
+    messageEndRef.current?.scrollIntoView({ behavior: 'smooth'});
+  }, [messages, isLoading]);
 
   return (
     <div className="flex-1 overflow-y-auto p-4 space-y-4 max-w-3xl w-full mx-auto">
